@@ -23,8 +23,7 @@ The app uses the [Open-Meteo Forecast API](https://open-meteo.com/en/docs), a fr
 ## Local setup
 
 ```bash
-# 1. Clone the repository
-git clone https://github.com/Aryan9111/Weather.git
+# 1.Repository
 cd Weather
 
 # 2. Install dependencies
